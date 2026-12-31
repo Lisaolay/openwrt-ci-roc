@@ -37,7 +37,7 @@ rm -rf feeds/luci/applications/luci-app-ddns
 rm -rf feeds/luci/applications/luci-app-frpc
 rm -rf feeds/luci/applications/luci-app-frps
 rm -rf feeds/luci/applications/luci-app-upnp
-rm -rf feeds/luci/applications/luci-app-wol
+# rm -rf feeds/luci/applications/luci-app-wol
 rm -rf feeds/luci/themes/luci-theme-argon
 rm -rf feeds/packages/net/open-app-filter
 rm -rf feeds/packages/net/ddns-scripts
@@ -88,8 +88,8 @@ git_sparse_clone master https://github.com/immortalwrt/packages net/miniupnpd
 mv -f package/miniupnpd feeds/packages/net/miniupnpd
 git_sparse_clone master https://github.com/immortalwrt/luci applications/luci-app-upnp
 mv -f package/luci-app-upnp feeds/luci/applications/luci-app-upnp
-git_sparse_clone master https://github.com/immortalwrt/luci applications/luci-app-wol
-mv -f package/luci-app-wol feeds/luci/applications/luci-app-wol
+# git_sparse_clone master https://github.com/immortalwrt/luci applications/luci-app-wol
+# mv -f package/luci-app-wol feeds/luci/applications/luci-app-wol
 git clone --depth=1 https://github.com/jerrykuku/luci-theme-argon feeds/luci/themes/luci-theme-argon
 git clone --depth=1 https://github.com/jerrykuku/luci-app-argon-config feeds/luci/applications/luci-app-argon-config
 git clone --depth=1 https://github.com/eamonxg/luci-theme-aurora feeds/luci/themes/luci-theme-aurora
